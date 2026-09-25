@@ -1,6 +1,7 @@
 ### Навигация
 * [[Home]]
-* [[Ideas]]
+* [[Ideas]] 
 * [[Evaluation]]
-* [[Concept]]
-* [[Stakeholders]]
+* [[Concept]] 
+* [[Economy]] 
+* [[Stakeholders]] 
