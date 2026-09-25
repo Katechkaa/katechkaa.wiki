@@ -3,5 +3,4 @@
 * [[Ideas]] 
 * [[Evaluation]]
 * [[Concept]] 
-* [[Economy]] 
 * [[Stakeholders]] 
