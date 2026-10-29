@@ -8,3 +8,4 @@
 * [[Development]]
 * [[Requirements]] 
 * [[Non functional requirements]]
+* [[Architecture]]
