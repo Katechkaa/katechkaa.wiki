@@ -11,3 +11,4 @@
 * [[Non functional requirements]] — Нефункциональные требования к системе (качество, надежность, безопасность).
 * [[Architecture]] — Диаграмма
 * [[WBS]] — Структурная декомпозиция проекта 
+* [[Бэклог задач (Issues)]](https://github.com/Katechkaa/katechkaa/issues)
