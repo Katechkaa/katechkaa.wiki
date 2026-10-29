@@ -9,3 +9,4 @@
 * [[Requirements]] 
 * [[Non functional requirements]]
 * [[Architecture]]
+* [[WBS]]
