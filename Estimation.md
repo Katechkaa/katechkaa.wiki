@@ -35,9 +35,9 @@
 ### 6. Ссылки на артефакты в GitHub
 * **Доска проекта и Road Map:** [TutorReminder Board](https://github.com/users/Katechkaa/projects/1/views/6) 
 * **Критические задачи:**
-  * Сбор требований и проектирование HLD (`WBS 3.1.2`) — [#15](https://github.com)
-  * Проектирование схемы данных БД (`WBS 1.2.1`) — [#18](https://github.com)
-  * Создание таблиц в БД (`WBS 1.2.2`) — [#5](https://github.com)
-  * Реализация CRUD-запросов (`WBS 1.2.3`) — [#19](https://github.com)
-  * Разработка модуля репетитора (`WBS 1.1.3`) — [#10](https://github.com)
-  * Ручное тестирование сценариев (`WBS 1.3.1`) — [#9](https://github.com)
+  * Сбор требований и проектирование HLD (`WBS 3.1.2`) — [#22](https://github.com/Katechkaa/katechkaa/issues/22)
+  * Проектирование схемы данных БД (`WBS 1.2.1`) — [#18](https://github.com/Katechkaa/katechkaa/issues/18)
+  * Создание таблиц в БД (`WBS 1.2.2`) — [#5](https://github.com/Katechkaa/katechkaa/issues/5)
+  * Реализация CRUD-запросов (`WBS 1.2.3`) — [#19](https://github.com/Katechkaa/katechkaa/issues/19)
+  * Разработка модуля репетитора (`WBS 1.1.3`) — [#8](https://github.com/Katechkaa/katechkaa/issues/8)
+  * Ручное тестирование сценариев (`WBS 1.3.1`) — [#9](https://github.com/Katechkaa/katechkaa/issues/9)
