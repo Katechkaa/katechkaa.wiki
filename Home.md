@@ -13,3 +13,4 @@
 * [[WBS]] — Структурная декомпозиция проекта 
 * [[Бэклог задач (Issues)]](https://github.com/Katechkaa/katechkaa/issues)
 * [[Оценка трудоемкости (PERT)|Estimation]]
+* [Бюджет и экономика проекта (Budget)](Budget)
