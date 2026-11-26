@@ -1,8 +1,8 @@
 ## Бюджет и экономика проекта (Budget)
 
 ### 1. Ссылки на артефакты
-* **Публичная таблица бюджета (Google Sheets, доступ на чтение):** [Открыть документ «Бюджет проекта TutorReminder»](ВСТАВЬ_ССЫЛКУ_НА_GOOGLE_SHEETS)
-* **График сверки трудозатрат по этапам (GitHub Insights):** [Открыть график Chart 1 (Hours by Phase)](ВСТАВЬ_ССЫЛКУ_НА_ГРАФИК_INSIGHTS)
+* **Публичная таблица бюджета (Google Sheets, доступ на чтение):** [Открыть документ «Бюджет проекта TutorReminder»](https://docs.google.com/spreadsheets/d/1ncffY8F8szvr-f-v6DyLqCxN5iKU3eRLFq2ZS4XK_2E/edit?usp=sharing)
+* **График сверки трудозатрат по этапам (GitHub Insights):** [Открыть график Chart 1 (Hours by Phase)]()
 
 ---
 
