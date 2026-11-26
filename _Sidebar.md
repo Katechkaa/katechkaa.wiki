@@ -11,5 +11,6 @@
 * [[Architecture]]
 * [[WBS]]
 * [[Estimation]]
-* [[Бюджет и экономика проекта (Budget)(Budget)]]
+* [Бюджет проекта (Budget)](Budget)
+
 
