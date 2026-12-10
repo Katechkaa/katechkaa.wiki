@@ -14,3 +14,4 @@
 * [[Бэклог задач (Issues)]](https://github.com/Katechkaa/katechkaa/issues)
 * [[Оценка трудоемкости (PERT)|Estimation]]
 * [Бюджет и экономика проекта (Budget)](Budget)
+* [Пользовательская документация и GitHub Pages (Pages)](Pages)
