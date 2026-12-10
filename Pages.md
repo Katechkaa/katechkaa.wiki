@@ -1,7 +1,7 @@
 ## Пользовательская документация и GitHub Pages (Pages)
 
 ### 1. Ссылки на артефакты
-* **Публичный сайт пользовательской документации (GitHub Pages):** [https://github.io](https://github.io)
+* **Публичный сайт пользовательской документации (GitHub Pages):** [https://github.io](https://katechkaa.github.io/katechkaa/)
 * **Пример успешного (зелёного) прогона в GitHub Actions:** [Посмотреть запуск workflow #2 (Deploy docs to GitHub Pages)](https://github.com/Katechkaa/katechkaa/actions/runs/48603599980)
 
 ---
