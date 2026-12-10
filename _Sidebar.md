@@ -12,5 +12,7 @@
 * [[WBS]]
 * [[Estimation]]
 * [Бюджет проекта (Budget)](Budget)
+* [Пользовательская документация и GitHub Pages (Pages)](Pages)
+
 
 
